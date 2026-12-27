@@ -3,6 +3,9 @@
 `bartec_gub.py` builds a FreeCAD assembly of the flameproof junction and pull boxes of the
 Bartec datasheet 413607 (GUB00 to GUB5, GUBW1 to GUBW4), with or without a window.
 
+## Preview
+<img width="1500" height="800" alt="preview" src="https://github.com/user-attachments/assets/a757dfc4-69a6-4150-8043-b59a212b0eac" />
+
 ## Concept
 
 The script is a **generator**, not a plug-in. It writes a document made only of native FreeCAD
