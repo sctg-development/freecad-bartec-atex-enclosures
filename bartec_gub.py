@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 SCTG Development - Ronan Le Meillat
+# SPDX-License-Identifier: MIT
 """
 EN: FreeCAD 26.3 assembly generator for Bartec GUB / GUBW enclosures (datasheet 413607).
 FR: Générateur d'assemblage FreeCAD 26.3 des boîtiers Bartec GUB / GUBW (datasheet 413607).
